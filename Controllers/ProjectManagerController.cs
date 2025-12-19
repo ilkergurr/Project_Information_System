@@ -5,6 +5,8 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 
 namespace PIS.Controllers
 {
+    using Microsoft.AspNetCore.Authorization;
+    [Authorize(Roles = "Admin")]
     public class ProjectManagerController : Controller
     {        private readonly IProjectService _projectService;
         private readonly ICategoryService _categoryService;

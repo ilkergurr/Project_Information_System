@@ -4,6 +4,8 @@ using PIS.Services.Contracts;
 
 namespace PIS.Controllers
 {
+    using Microsoft.AspNetCore.Authorization;
+    [Authorize(Roles = "Admin")]
     public class CategoriesController : Controller
     {
         private readonly ICategoryService _categoryService;

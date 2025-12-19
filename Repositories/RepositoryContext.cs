@@ -11,6 +11,7 @@ namespace PIS.Repositories
 
         public DbSet<Project> Projects { get; set; }
         public DbSet<Category> Categories { get; set; }
+        public DbSet<AdminUser> AdminUsers { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

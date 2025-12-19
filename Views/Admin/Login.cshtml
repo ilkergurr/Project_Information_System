@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Admin Girişi";
+}
+
+<h2>Admin Girişi</h2>
+
+<form asp-action="Login" method="post">
+    <div class="form-group">
+        <label>Kullanıcı Adı</label>
+        <input name="username" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Parola</label>
+        <input name="password" type="password" class="form-control" />
+    </div>
+    <input type="hidden" name="returnUrl" value="@ViewData["ReturnUrl"]" />
+    <button type="submit" class="btn btn-primary">Giriş</button>
+</form>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="text-danger">@foreach (var m in ViewData.ModelState.Values.SelectMany(v => v.Errors)) { <div>@m.ErrorMessage</div> }</div>
+}

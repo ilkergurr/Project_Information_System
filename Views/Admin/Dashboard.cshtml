@@ -1,0 +1,36 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<h2>Admin Dashboard</h2>
+
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Toplam Proje</h5>
+                <p class="card-text display-6">@ViewBag.ProjectCount</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Toplam Kategori</h5>
+                <p class="card-text display-6">@ViewBag.CategoryCount</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mb-4">
+    <a asp-controller="ProjectManager" asp-action="Create" class="btn btn-outline-primary me-2">Proje Ekle</a>
+    <a asp-controller="ProjectManager" asp-action="Index" class="btn btn-outline-primary me-2">Projeleri Listele</a>
+    <a asp-controller="Categories" asp-action="Create" class="btn btn-outline-success me-2">Kategori Ekle</a>
+    <a asp-controller="Categories" asp-action="Index" class="btn btn-outline-success">Kategorileri Listele</a>
+</div>
+
+<p>Hoş geldiniz, <strong>@User.Identity?.Name</strong></p>
+<p>
+    <a asp-controller="Admin" asp-action="Logout" class="btn btn-secondary">Çıkış Yap</a>
+</p>

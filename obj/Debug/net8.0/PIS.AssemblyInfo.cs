@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PIS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8cfbd3051fc2c94a4962f04baff5d61f715b4759")]
 [assembly: System.Reflection.AssemblyProductAttribute("PIS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PIS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
